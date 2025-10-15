@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">PracticaAutenticacionMartinezK</string>
+    <string name="Correo">Correo</string>
+    <string name="Contraseña">Contraseña</string>
+    <string name="entrar">Entrar</string>
+    <string name="registro">Registrarse</string>">
+    <string name="cerrarSesion">Cerrar Sesión</string>">
+    <string name="confirmContrasena">Confirmar Contraseña</string>
+    <string name="registrate">Regístrate</string>">
+
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "139762997293",
+    "project_id": "ejemplologin-33abc",
+    "storage_bucket": "ejemplologin-33abc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139762997293:android:07f6d339709416d43940a4",
+        "android_client_info": {
+          "package_name": "martinez.kimberli.practicaautenticacionmartinezk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7uV80zQfkONrEl5wzFszjAwcimcudwpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
